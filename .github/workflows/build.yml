@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
-      - run: unzip -q campanero3.zip -d mod
+      - run: unzip -q campanero4.zip -d mod
       - run: gradle build
         working-directory: mod
       - uses: actions/upload-artifact@v4
