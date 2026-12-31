@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
-      - run: unzip -q campanero16.zip -d mod
+      - run: ls -la && unzip -q "$(ls campanero16*.zip | head -n 1)" -d mod
       - run: gradle build
         working-directory: mod
       - uses: actions/upload-artifact@v4
